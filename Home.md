@@ -22,9 +22,9 @@ I-ADOPT organized four official [RDA events](https://github.com/i-adopt/RDA-WG-I
 
 If you want to **participate**, please:
 
-* subscribe to I-ADOPT
-* contribute with your user story in our GitHub repository
-* participate in the I-ADOPT survey about terminologies and annotation practices of observable properties
+* subscribe to [I-ADOPT](https://www.rd-alliance.org/node/61856/members)
+* contribute with your user story in our dedicated [GitHub repository](https://github.com/i-adopt/users_stories/issues)
+* participate in the I-ADOPT [survey about terminologies](http://480p4.r.a.d.sendibm1.com/mk/cl/f/cGClYtT-DX7dNAWzBHGjesjDl5E4AwauHedScV42g9ER3a1LYxurZywVra5DEwxtY1S0dIwky1pAQ6fPeVwLLSO9UUKiWxkQ-3pgBXPa5WbHE5SElNB7LAlZnx94lioeO3LZs5fwEDjAmgYHpaLq9uddwKe9vS7nh8E1w90qrrXqlcl6IoqsQeE-OwKmyEQe3f7ecAMQItxulPnhGg) and annotation practices of observable properties
 
 
 Working Group **meetings times**:
