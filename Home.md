@@ -16,6 +16,24 @@ Task 5: Develop the Interoperability Framework - Nov 20 - Feb 21
 
 Task 6: Test local mapping design patterns - March 21 - June 21
 
+
 I-ADOPT organized four official [RDA events](https://github.com/i-adopt/RDA-WG-I-ADOPT-documentation/wiki/Events).
+
+
+If you want to **participate**, please:
+
+* subscribe to I-ADOPT
+* contribute with your user story in our GitHub repository
+* participate in the I-ADOPT survey about terminologies and annotation practices of observable properties
+
+
+Working Group **meetings times**:
+
+2 teleconferences per month:
+
+* first Thursday at 18:00 CET (US-friendly)
+
+* third Tuesday at 10:00 CET (Australia-friendly)
+
 
 More material can be found in [resources](https://github.com/i-adopt/RDA-WG-I-ADOPT-documentation/wiki/Resources).
