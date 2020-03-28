@@ -1,4 +1,4 @@
-Welcome to the RDA-WG-I-ADOPT-documentation wiki!
+# Welcome to the RDA-WG-I-ADOPT-documentation wiki!
 
 The activity proposed by this group will address the I (interoperability) of the FAIR data principles by developing an Interoperability Framework for describing observable properties, focusing on environmental sciences in a first instance. This conceptual framework will foster interoperability between cross-domain terminologies by providing a common method to systematically express or represent observable properties, thus paving the way for seamless terminology alignment. 
 
