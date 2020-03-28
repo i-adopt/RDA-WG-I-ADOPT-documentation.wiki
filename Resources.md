@@ -1,0 +1,1 @@
+I-ADOPT [case statement](https://www.rd-alliance.org/sites/default/files/case_statement/I-ADOPT%20WG%20case%20statement.pdf)
