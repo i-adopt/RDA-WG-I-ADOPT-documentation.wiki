@@ -16,4 +16,4 @@ Task 5: Develop the Interoperability Framework - Nov 20 - Feb 21
 
 Task 6: Test local mapping design patterns - March 21 - June 21
 
-More details to be found here.
+More details to be found [here](https://github.com/i-adopt/RDA-WG-I-ADOPT-documentation/wiki/Resources).
