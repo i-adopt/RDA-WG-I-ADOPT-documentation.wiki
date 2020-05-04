@@ -30,9 +30,9 @@ If you want to **participate**, please:
 * contribute with your user story in our dedicated [GitHub repository](https://github.com/i-adopt/users_stories/issues)
 * participate in the **I-ADOPT survey** about terminologies and annotation practices of observable properties
 Depending on your time you can choose ONE of the following to complete:
-* [Short survey for terminology providers] (https://survey.lter-europe.net/index.php/219398?lang=en) (7 min/25 questions)
-* [Short survey for terminology consumers] (https://survey.lter-europe.net/index.php/351768?lang=en) (7 min/25 questions)
-* [Comprehensive survey for terminology providers and/or consumers] (http://480p4.r.a.d.sendibm1.com/mk/cl/f/cGClYtT-DX7dNAWzBHGjesjDl5E4AwauHedScV42g9ER3a1LYxurZywVra5DEwxtY1S0dIwky1pAQ6fPeVwLLSO9UUKiWxkQ-3pgBXPa5WbHE5SElNB7LAlZnx94lioeO3LZs5fwEDjAmgYHpaLq9uddwKe9vS7nh8E1w90qrrXqlcl6IoqsQeE-OwKmyEQe3f7ecAMQItxulPnhGg) (~30 min /46 questions)
+* [Short survey for terminology providers](https://survey.lter-europe.net/index.php/219398?lang=en) (7 min/25 questions)
+* [Short survey for terminology consumers](https://survey.lter-europe.net/index.php/351768?lang=en) (7 min/25 questions)
+* [Comprehensive survey for terminology providers and/or consumers](http://480p4.r.a.d.sendibm1.com/mk/cl/f/cGClYtT-DX7dNAWzBHGjesjDl5E4AwauHedScV42g9ER3a1LYxurZywVra5DEwxtY1S0dIwky1pAQ6fPeVwLLSO9UUKiWxkQ-3pgBXPa5WbHE5SElNB7LAlZnx94lioeO3LZs5fwEDjAmgYHpaLq9uddwKe9vS7nh8E1w90qrrXqlcl6IoqsQeE-OwKmyEQe3f7ecAMQItxulPnhGg) (~30 min /46 questions)
 
 
 
