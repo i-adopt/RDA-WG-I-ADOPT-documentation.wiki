@@ -46,3 +46,5 @@ Working Group **meetings times**:
 
 
 More material can be found in [resources](https://github.com/i-adopt/RDA-WG-I-ADOPT-documentation/wiki/Resources).
+
+Find us on twitter:  https://twitter.com/IAdoptRda
